@@ -1,0 +1,1 @@
+"""Standalone satire vault helpers for TAG builds and desk automation."""
