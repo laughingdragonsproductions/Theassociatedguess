@@ -311,9 +311,10 @@ def escape(text: str) -> str:
 
 
 def article_href(slug: str, depth: int = 0) -> str:
+    """Article URLs always include /article/. Section pages sit one level down."""
     if depth <= 0:
         return f"article/{slug}/"
-    return f"../{slug}/"
+    return ("../" * depth) + f"article/{slug}/"
 
 
 def home_anchor(fragment: str, depth: int = 0, on_homepage: bool = False) -> str:
